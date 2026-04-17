@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact form</title>
+</head>
+<body>
+  <h2>Contact Us</h2>
+<form action="#" method="POST">
+
+  <p>Name</p>
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <p>Last Name</p>
+  <input type="text" last name="last name" placeholder="last name" required>
+
+  <p>Email</p>
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <p>Password</p>
+  <input type="password" name="password" placeholder="password" required>
+
+  <p>Phone No</p>
+  <input type="Phone No" name="phone no" placeholder="phone no" minlength="10" maxlength="12" required>
+
+  <p>Gender</p>
+  <label><input type="radio" name="gender" value="male"> Male</label>
+  <label><input type="radio" name="gender" value="female"> Female</label>
+
+  <p>Hobbies</p>
+  <label><input type="checkbox" name="hobby" value="reading"> Reading</label>
+  <label><input type="checkbox" name="hobby" value="sports"> Sports</label>
+  <label><input type="checkbox" name="hobby" value="sports"> dancing</label>
+  <label><input type="checkbox" name="hobby" value="sports">Badmintion</label>
+  <div>
+    <p>Country</p>
+  <select name="country" required>
+    <option value="">Select Country</option>
+    <option value="india">India</option>
+  </select>
+</div>
+
+<div>
+  <p>Address</p>
+  <textarea name="Address" placeholder="Type your text here"></textarea>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</div>
+</form>
+</body>
+</html>
